@@ -66,12 +66,12 @@ function App() {
 export default App;
 ```
 The `Route` component has two required properties.
-1. `path` is a  property that defines your component address. For example, when you write in your address bar `localhost:3000/page1` route with path `page-1` will be displayed. The path should be a [valid URL path](https://www.w3.org/TR/2011/WD-html5-20110525/urls.html#valid-url). There are also two special paths reserved: `/` and `/404`.
+1. The `path` is a property that defines your component address. For example, if you write `localhost:3000/page1` in your address bar, your browser displays page 1. The path should be a [valid URL path](https://www.w3.org/TR/2011/WD-html5-20110525/urls.html#valid-url). There are also two reserved paths: `/` and `/404`.
 		
    * `/` means index route. This route will be displayed when you enter your page `localhost:3000/` without a specific path.
-   * `/404` means page not found. This route is displayed if you try to open a page with a path that isn't defined in the Navigation component. For example `localhost:3000/page3`.
+   * `/404` means page not found. This route is displayed if you try to open a page with a path that the `Navigation` component hasn't registered. For example: `localhost:3000/page3`.
 		
-2. `component` This property defines which page will be displayed. It can be any [JSX component](https://reactjs.org/docs/introducing-jsx.html), but if you want to animate your page during the transition, it must be a [React.forwardRef](https://reactjs.org/docs/forwarding-refs.html) component.
+2. The component property defines which page will be displayed. It can be any [JSX component](https://reactjs.org/docs/introducing-jsx.html), but if you want to animate your page during the transition, it must be a [React.forwardRef](https://reactjs.org/docs/forwarding-refs.html) component.
 
 ## Links
 
@@ -121,12 +121,11 @@ function App() {
 
 export default App;
 ```  
-`Link` it's a simple link component.
-It has one required prop `to`, That defines where you will be redirected if you click a link.
+The `Link` component has one required property. It's `to`, that's defines where your browser redirects you if you click a link.
+The link also has two optional properties: `className` and `style`. [You can use them to style your link](https://reactjs.org/docs/faq-styling.html). From CSS side Link is just an [
+\<a\>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a) tag.
 
-The link also has two optional props ``className`` and `style` that allow you to style your link. From CSS side Link is just an `<a>` tag.
-
-## Navigation bar add footer
+## Navigation bar
 Links in our pages are very similar. So move it outside to simplify our code.
 
 ```JSX
@@ -163,7 +162,7 @@ function App() {
 export default App;
 ```
 
-All JSX components that's aren't <Route /> will be ignored and in a result displayed normally. 
+If the `Router` finds [JSX](https://reactjs.org/docs/introducing-jsx.html) components that aren't `Route` type, it skips those components (React simply displays those components).
 
 Ok, now let's add the footer in the same way.
 
