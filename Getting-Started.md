@@ -84,36 +84,36 @@ function App() {
   return (
      <Navigation>
        <Route
-        path="/"
-        component={(
-          <>
-            Main
-            <Link to="/page1">Go to page 1</Link>
-            <Link to="/page2">Go to page 2</Link>
-          </>
-        )}
+         path="/"
+         component={(
+           <>
+             Main
+             <Link to="/page1">Go to page 1</Link>
+             <Link to="/page2">Go to page 2</Link>
+           </>
+         )}
        />
            
        <Route
-        path="/page1"
-        component={(
-          <>
-            Page 1
-            <Link to="/1">Go to main page</Link>
-            <Link to="/page2">Go to page 2</Link>
-          </>
-        )}
+         path="/page1"
+         component={(
+           <>
+             Page 1
+             <Link to="/1">Go to main page</Link>
+             <Link to="/page2">Go to page 2</Link>
+           </>
+         )}
        />
            
        <Route
-        path="/page2"
-        component={(
-          <>
-            Page 2
-            <Link to="/">Go to main page</Link>
-            <Link to="/page1">Go to page 1</Link>
-          </>
-        )}
+         path="/page2"
+         component={(
+           <>
+             Page 2
+             <Link to="/">Go to main page</Link>
+             <Link to="/page1">Go to page 1</Link>
+           </>
+         )}
        />
     </Navigation>
   );
@@ -142,18 +142,18 @@ function App() {
       </nav>
 
       <Route
-       path="/"
-       component={<>Main</>}
+        path="/"
+        component={<>Main</>}
       />
 
       <Route
-       path="/page1"
-       component={(<>Page 1</>}
+        path="/page1"
+        component={<>Page 1</>}
       />
 
       <Route
-       path="/page2"
-       component={<>Page 2</>}
+        path="/page2"
+        component={<>Page 2</>}
       />
    </Navigation>
   );
@@ -179,18 +179,18 @@ function App() {
       </nav>
       
       <Route
-       path="/"
-       component={<>Main</>}
+        path="/"
+        component={<>Main</>}
       />
           
       <Route
-       path="/page1"
-       component={(<>Page 1</>}
+        path="/page1"
+        component={<>Page 1</>}
       />
           
       <Route
-       path="/page2"
-       component={<>Page 2</>}
+        path="/page2"
+        component={<>Page 2</>}
       />
           
       <footer>© Someone 2077</footer>
