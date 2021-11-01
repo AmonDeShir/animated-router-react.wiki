@@ -1,4 +1,3 @@
-# Getting Started
 To use Animated Router, you will need a react project. Use [Create React App](https://create-react-app.dev/) to create one.
 
 Yarn
